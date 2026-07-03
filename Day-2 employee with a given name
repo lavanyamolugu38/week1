@@ -1,0 +1,9 @@
+let employees = [
+  { name: "Lavanya", role: "Developer", salary: 50000 },
+  { name: "Mini", role: "Tester", salary: 40000 },
+  { name: "Swety", role: "Manager", salary: 60000 }
+];
+
+let employee = employees.find(emp => emp.name === "Mini");
+
+console.log(employee);
