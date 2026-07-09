@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Directory</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <h1>Employee Directory</h1>
+
+        <p>Manage and View Employee Information</p>
+
+    </header>
+
+
+
+    <!-- Search and Filter -->
+
+    <section class="controls">
+
+        <div class="control-group">
+
+            <label for="search">
+                Search Employee
+            </label>
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Enter employee name">
+
+        </div>
+
+
+
+        <div class="control-group">
+
+            <label for="department">
+                Department
+            </label>
+
+            <select id="department">
+
+                <option value="All">
+                    All Departments
+                </option>
+
+                <option value="Human Resources">
+                    Human Resources
+                </option>
+
+                <option value="Information Technology">
+                    Information Technology
+                </option>
+
+                <option value="Finance">
+                    Finance
+                </option>
+
+            </select>
+
+        </div>
+
+
+
+        <div class="control-group">
+
+            <button id="sortButton">
+
+                Sort by Name
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Employee Count -->
+
+    <section class="count-section">
+
+        <h3 id="employeeCount">
+
+            Showing 0 Employees
+
+        </h3>
+
+    </section>
+
+
+
+    <!-- No Results -->
+
+    <p id="noResults">
+
+        No employees found.
+
+    </p>
+
+
+
+    <!-- Employee Cards -->
+
+    <main>
+
+        <div
+            id="employeeContainer"
+            class="employee-container">
+
+        </div>
+
+    </main>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            Created by Lavanya
+
+        </p>
+
+        <p>
+
+            Week 1 Capstone Project
+
+        </p>
+
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
